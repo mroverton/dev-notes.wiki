@@ -2,6 +2,7 @@
 # ~/.gitconfig
 
 ## aliases
+```
 [alias]
     a = add
     ac = commit -am
@@ -46,3 +47,4 @@
     timeline = log --graph --branches --pretty=oneline --decorate
     mkbranch = "!f(){ git branch ${1} && git co ${1} && git push origin ${1} && git branch --set-upstream-to=remotes/origin/${1} ; };f"
     rmbranch = "!f(){ git branch -d ${1} ; git push origin --delete ${1}; };f"
+```
