@@ -2,6 +2,12 @@
 
 https://mroverton.github.io/dev-notes/index.html
 
-[[Ruby|Ruby]]
+[[Ruby]]
 
-[[Sub/Spring]]
+[[Java]]
+
+
+
+
+[Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+
