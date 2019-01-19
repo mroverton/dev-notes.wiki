@@ -6,17 +6,24 @@ https://docs.docker.com/reference/
 
 [[Docker-Compose]]
 
-# My Aliases
+## My Aliases
 ```
 alias d=docker
 alias dc=docker-compose
 ```
 
+
+## Tips
 ```
 d exec -it <container> bash # login to running container
 d run --rm -it <image> bash # Run image in image. Use 'd ps -a' to see last failed build
 ---------------------------------------
 watch -n2 docker-compose ps
+
+---------------------------------------
+# docker stats
+docker stats --no-stream $(docker ps --format {{.Names}}) 
+# runs once. Remove --no-stream to run continuously
 ---------------------------------------
 # check resources
 docker system df
