@@ -13,6 +13,31 @@ ssh-keygen -f ~/.ssh/myfile.pem
 ssh-keygen -y -f prod-dairy.pem |pbcopy
 
 ```
+
+## SSH Config file snipets
+```
+# ----------
+Host a alias list # valid for ssh, scp, rsync and others
+    HostName fqdn or IP
+    User ubuntu # ec2-user on redhat
+    IdentityFile ~/.ssh/my-key.pem
+
+# ----------
+# AWS IP Defaults
+Host 52.* 50.* 54.* 35.* 34.* 107.*
+    User ubuntu
+    #User ec2-user
+    IdentityFile ~/.ssh/aws-key.pem
+# ----------
+# All hosts 
+Host *
+    AddressFamily inet
+    Protocol 2
+    Compression yes
+    ServerAliveInterval 30
+    TCPKeepAlive yes
+```
+
 ## AWS code-commit 
 ```
 # .ssh/config snipet
