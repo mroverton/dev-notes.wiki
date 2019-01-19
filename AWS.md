@@ -1,2 +1,31 @@
 # AWS Notes
 - [SDKs](https://aws.amazon.com/getting-started/tools-sdks/)
+
+## CLI Tools
+```
+pip install aws-cli
+pip install aws-shell
+```
+
+## S3 config
+```
+# ~/.aws/config
+[default]
+region = us-west-2
+s3 =
+  max_concurrent_requests = 20
+  max_queue_size = 10000
+  multipart_threshold = 1GB
+  multipart_chunksize = 1GB
+```
+
+## S3 bucket policies
+```
+aws --profile myprod s3api get-bucket-policy --bucket bname |jq '.Policy | fromjson'
+```
+
+## S3 list sorted
+```
+# All files sorted
+aws s3 ls --human-readable --recursive s3://bname/|sort|tee s3-files.sorted
+```
