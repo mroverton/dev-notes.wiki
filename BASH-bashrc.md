@@ -1,8 +1,6 @@
 ```
 #export LC_ALL=C
 export PAGER=less
-export GMAIL_USERNAME=myron.overton@sageinsights.com
-export GMAIL_PASSWORD=m55SageSage..
 export TZ=America/Denver
 
 PATH=$HOME/bin:$PATH
