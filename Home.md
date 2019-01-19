@@ -1,9 +1,15 @@
 # Welcome to the dev-notes wiki!
 
 - [[BASH]]
-  - [[Alias|BASH-Alias]]
-- [[Ruby]]
+  - [[alias|BASH-Alias]]
+  - [[bashrc|BASH-bashrc]]
+- [[Docker]]
+- [[GIT]]
 - [[Java]]
+  - [[Spring|Java-Spring]]
+- [[Ruby]]
+- [[SSH]]
+- [[VI]]
 
 [GitHubPages](https://mroverton.github.io/dev-notes/index.html)
 
