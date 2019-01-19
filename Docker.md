@@ -44,7 +44,7 @@ docker images |egrep '^7' |grep 1.2.0.36 |awk '{print $3}'|sort -u |xargs docker
 # ecr tokens in ~/.docker/config.json
 
 # health
-docker inspect --format='{{json .State.Health}}' $(dc ps -q dn2k-config) |jq .
+docker inspect --format='{{json .State.Health}}' $(dc ps -q svcname) |jq .
 ```
 
 ## Compose
