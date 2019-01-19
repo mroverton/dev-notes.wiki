@@ -67,7 +67,7 @@ docker run -it --rm --privileged --pid=host justincormack/nsenter1
 ```
 sysctl -w vm.max_map_count=262144
 ```
-## disk usage insight container
+## disk usage inside container
 
 `docker run --rm alpine df -h`
 
