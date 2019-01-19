@@ -2,12 +2,13 @@
 
 https://mroverton.github.io/dev-notes/index.html
 
-[[Ruby]]
+- [[BASH]]
+  - [[Alias|BASH-Alias]]
+- [[Ruby]]
+- [[Java]]
 
-[[Java]]
 
 
 
-
-[Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+[GitHub Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
