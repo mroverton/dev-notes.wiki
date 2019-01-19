@@ -4,6 +4,8 @@ https://docs.docker.com/
 
 https://docs.docker.com/reference/
 
+[[Docker-Compose]]
+
 # My Aliases
 ```
 alias d=docker
@@ -47,15 +49,6 @@ docker images |egrep '^7' |grep 1.2.0.36 |awk '{print $3}'|sort -u |xargs docker
 docker inspect --format='{{json .State.Health}}' $(dc ps -q svcname) |jq .
 ```
 
-## Compose
-```
-dc build
-dc create
-dc up # foreground
-dc up -d # background
-dc create --force-recreate --build [service-name]
-dc logs -f --no-color |grep x|less
-```
 ## Accessing Docker VM
 https://gist.github.com/BretFisher/5e1a0c7bcca4c735e716abf62afad389
 ```
