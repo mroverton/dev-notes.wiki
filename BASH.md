@@ -4,8 +4,7 @@
 [ -e ~/.bash/bashrc ] && . ~/.bash/bashrc
 [ -e ~/.bash/aliases.sh ] && . ~/.bash/aliases.sh
 ```
-[[BASH Alias]]
-[[BASH bashrc]]
+[[BASH Alias]] -- [[BASH bashrc]]
 
 ```
 tail -0F
