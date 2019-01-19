@@ -17,7 +17,7 @@ alias Bi='mvn clean install'
 alias bni='./mvnw -Dmaven.test.skip=true clean install'
 alias Bni='mvn -Dmaven.test.skip=true clean install'
 alias bnio='mvn -o -Dmaven.test.skip=true clean package'
-alias bo='mvn install -Dmaven.test.skip -pl !dn2k-web -o'
+alias bo='mvn install -Dmaven.test.skip -pl !skipthis-web -o'
 alias bt='mvn clean test'
 
 alias c=code-insiders
@@ -70,7 +70,7 @@ function rot () { awk -F\| '{for(i=1;i<=NF;i++){print i" - "$i}; print "--------
 alias rr='bundle exec rails'
 
 alias ssr='ssh-keygen -R'
-# alias ssp='ssh pna -t sudo su - dn2k'
+# alias ssp='ssh pna -t sudo su - user2'
 alias st=stree
 
 alias t='less -i'
