@@ -6,17 +6,6 @@
 ```
 [[BASH Alias]] -- [[BASH bashrc]]
 
-```
-tail -0F
-
-# sequenses
-for i in `seq 1 5`;do x; done
-
-# password/UUID gen
-uuidgen
-
-```
-
 ## Run command as user that does not have a shell
 ```
 su - -s /bin/bash tomcat8
