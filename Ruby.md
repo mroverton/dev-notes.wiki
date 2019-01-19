@@ -3,7 +3,6 @@
 ***
 
 ## Random String
-`
-require 'securerandom'
-SecureRandom.hex(32)
-`
+
+  require 'securerandom'
+  SecureRandom.hex(32)
