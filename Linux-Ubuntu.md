@@ -36,3 +36,8 @@ apt list --upgradable
 
 lsof -ni:80 # process listening on port 80
 ```
+## netstat
+```
+# ss - new (ubuntu only?)
+ss -nlt # tcp listening
+```
