@@ -8,3 +8,8 @@
 
 ## Oauth2 Example
 - https://spring.io/guides/tutorials/spring-boot-oauth2/
+
+## Maven
+```
+mvn spring-boot:run
+```
