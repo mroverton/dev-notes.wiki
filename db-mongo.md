@@ -1,5 +1,5 @@
 ```
-mongodump --db dname --out `date '+%Y-%m-%d-dn2k-'``hostname`
+mongodump --db dname --out `date '+%Y-%m-%d-mongo-'``hostname`
 mongorestore --db dname --drop
 mongorestore --host dev-set/10.1.5.32:27017 --db dname --drop
 mongorestore --db dname --drop
