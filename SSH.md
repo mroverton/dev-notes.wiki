@@ -55,3 +55,9 @@ Host git-codecommit.*.amazonaws.com
 
 
 ```
+## Tunneling
+### remote x11 process
+`ssh -X 10.190.251.79 -t sudo su - bbbuser -c jconsole`
+### mongo
+`ssh -vnNT -L localhost:27019:10.1.4.16:27017 mongo-prod # -f to bg`
+
