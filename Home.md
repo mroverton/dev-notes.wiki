@@ -1,16 +1,23 @@
 # Welcome to the dev-notes wiki!
-
-- [[docker]]
-- [[GIT|tools-git]]
+## Languages
 - [[java]]
 - [[ruby]]
+- [[python]]
+- [[golang|lang go]]
+## Virtual
+- [[docker]]
+## Cloud
+- [[aws]]
+## Util
 - [[shell]] - BASH, ...
 - [[tools]] - GIT, AWK, ...
+## Network
+- [[network]]
 - [[ssh]]
+- [[html]]
+## Editors
 - [[vi]]
-
-https://pages.github.com/
-
-[MyGitHubPages](https://mroverton.github.io/dev-notes/index.html)
-
-[GitHub Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+## GitHub
+- https://pages.github.com/
+- [MyGitHubPages](https://mroverton.github.io/dev-notes/index.html)
+- [GitHub Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
