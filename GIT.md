@@ -1,6 +1,47 @@
 # GIT Notes
-# ~/.gitconfig
+```
+git fetch origin
+git pull origin master
+git branch -d -r origin/mro_config_apr08
+git push origin :mro_config_apr08
+git submodule update --init —recursive
+git reset -q --hard 7f7dba1...20457159
+git push -v --tags --set-upstream origin mro_replayer:mro_replayer
+git checkout -b atalla_driver --track origin/atalla_driver
+git submodule update --init --recursive
 
+git log --decorate --all --oneline --graph
+git log v1.3.0.17..v1.3.0.18 --decorate --all --oneline --graph
+
+# commits with deletes
+git log --summary --diff-filter=D
+
+# protect against Windows line endings
+git config --global core.autocrlf true
+
+# What changed
+git-all.rb \
+-q log v1.3.0.17..v1.3.0.18 \
+--pretty=format:'%ad -- %s' \
+--date=format:'%Y-%m-%d %H:%M:%S' \
+release/1.3.0 \
+| egrep ^20 \
+| sort -u
+
+# BitBucket Rename
+- Lock old repo in BitBucket
+- Create new repo in BitBucket
+git clone --bare old-ref
+cd old
+git push --mirror new-ref
+# all git-sha are the same
+
+# working on a feature...What repos need to merge?
+ga fa
+ga l ..origin/develop |t
+```
+
+## ~/.gitconfig
 ## aliases
 ```
 [alias]
