@@ -97,6 +97,8 @@ export CHART_BUCKET=s3://example-chart-store-$(cat /dev/random | LC_ALL=C tr -dc
 openssl rand 16 -hex
 node -e "console.log(require('crypto').randomBytes(256).toString('base64'));"
 uuidgen
+pwgen 50 1 -s > passphrase
+
 ```
 
 ## Sequence
