@@ -1,5 +1,10 @@
 # HTML
 
+## Ref
+- https://developer.mozilla.org/en-US/docs/Glossary/HTML
+- https://www.w3schools.com/html/
+
+
 ## Check SSL Certs
 ```
 echo |openssl s_client -connect localhost:443
