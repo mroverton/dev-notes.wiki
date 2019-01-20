@@ -1,7 +1,10 @@
 ```
 #export LC_ALL=C
 export PAGER=less
+export EDITOR=vi
 export TZ=America/Denver
+
+set -o emacs; set +o vi
 
 PATH=$HOME/bin:$PATH
 PATH=$PATH:/usr/local/sbin
