@@ -5,6 +5,12 @@ http://maven.apache.org/plugins/maven-deploy-plugin/
 http://maven.apache.org/plugins/maven-deploy-plugin/deploy-file-mojo.html
 http://maven.apache.org/maven-release/maven-release-plugin/
 
+## Skip Tests
+```
+-Dmaven.test.skip=true will not compile or run tests
+-DskipTests will compile but not run tests
+```
+
 ## Check versions 
 ```
 mvn versions:display-dependency-updates
