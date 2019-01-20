@@ -1,4 +1,4 @@
-# Welcome to the dev-notes wiki!
+# Welcome to my dev-notes wiki!
 ## Languages
 - [[java]]
 - [[ruby]]
