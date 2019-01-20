@@ -1,11 +1,11 @@
 # Welcome to the dev-notes wiki!
 
 - [[docker]]
-  - [[compose|docker-compose]]
 - [[GIT|tools-git]]
 - [[java]]
 - [[ruby]]
-- [[shell]]
+- [[shell]] - BASH, ...
+- [[tools]] - GIT, AWK, ...
 - [[ssh]]
 - [[vi]]
 
