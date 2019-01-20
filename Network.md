@@ -12,3 +12,16 @@ sudo killall -HUP mDNSResponder;sudo killall mDNSResponderHelper;sudo dscacheuti
 ```
 tcpdump -ni en0 'tcp[tcpflags] & (tcp-syn|tcp-fin) != 0'
 ```
+
+```
+sudo route del default
+sudo route add default gw 10.182.200.1 eth1
+traceroute -n -w 1 10.182.200.100
+
+# Connection tests
+echo X | telnet -e X 192.168.1.135 3306
+nc -v -z -w1 192.168.1.135 3306
+
+# Linux listening Ports
+ss -nlt
+```
