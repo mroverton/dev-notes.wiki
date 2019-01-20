@@ -1,5 +1,9 @@
 # Python Notes
 
+## Paths
+```
+print "\n".join(sys.path)
+```
 ## get IP
 ```
 hostname -I
