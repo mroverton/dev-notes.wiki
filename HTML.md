@@ -1,4 +1,11 @@
 # HTML
+
+## Check SSL Certs
+```
+echo |openssl s_client -connect localhost:443
+```
+
+
 ## sample index.html
 ```
 <!doctype html>
