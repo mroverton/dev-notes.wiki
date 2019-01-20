@@ -3,7 +3,7 @@
 - [[java]]
 - [[ruby]]
 - [[python]]
-- [[golang|lang go]]
+- [[go|lang go]]
 ## Virtual
 - [[docker]]
 ## Cloud
