@@ -7,3 +7,7 @@ tf show |grep -A2 'aws_iam_access_key.user_file_'
 terraform state rm module.EzFeedFeedWorker
 tf destroy -force -refresh=false # when bucket is already gone
 ```
+## Create a graph with dot
+```
+terraform graph | dot -Tpdf > tf-graph.pdf
+```
