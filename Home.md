@@ -1,4 +1,6 @@
 # Welcome to my dev-notes wiki!
+## Web
+- [[HTML|web-html]]
 ## Languages
 - [[java]]
 - [[ruby]]
