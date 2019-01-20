@@ -15,3 +15,16 @@ swapon /swapfile
 EDITOR=vi vi /etc/fstab
 /swapfile   none    swap    sw    0   0
 ```
+
+## Time Setup NTP
+```
+echo "America/Denver" > /etc/timezone
+dpkg-reconfigure --frontend noninteractive tzdata
+
+https://aws.amazon.com/premiumsupport/knowledge-center/system-clock-drift-ubuntu/
+server 0.amazon.pool.ntp.org
+server 1.amazon.pool.ntp.org
+server 2.amazon.pool.ntp.org
+server 3.amazon.pool.ntp.org
+timedatectl
+```
