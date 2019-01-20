@@ -38,3 +38,7 @@ date -d -30days '+%Y%m%d%H%M%S' # linux
 # mysql client Only works on Linux
 SET time_zone = 'America/Los_Angeles';
 ```
+## NTP
+```
+watch -n2 ntpq --numeric --peers
+```
