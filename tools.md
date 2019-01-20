@@ -1,2 +1,3 @@
 - [[GIT|tools-git]]
 - [[AWK|tools-awk]]
+- [[jq|tools-jq]]
