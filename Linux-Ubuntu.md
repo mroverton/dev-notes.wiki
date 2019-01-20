@@ -28,3 +28,9 @@ server 2.amazon.pool.ntp.org
 server 3.amazon.pool.ntp.org
 timedatectl
 ```
+
+```
+lsb_release -a
+rm -rf /var/lib/apt/lists/* # apt cleanup
+apt list --upgradable
+```
