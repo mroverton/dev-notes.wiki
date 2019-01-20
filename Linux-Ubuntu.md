@@ -33,4 +33,6 @@ timedatectl
 lsb_release -a
 rm -rf /var/lib/apt/lists/* # apt cleanup
 apt list --upgradable
+
+lsof -ni:80 # process listening on port 80
 ```
