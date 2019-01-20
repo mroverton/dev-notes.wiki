@@ -41,3 +41,8 @@ lsof -ni:80 # process listening on port 80
 # ss - new (ubuntu only?)
 ss -nlt # tcp listening
 ```
+
+# top package
+```
+apt install procps-ng
+```
