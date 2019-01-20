@@ -1,16 +1,13 @@
 # Welcome to the dev-notes wiki!
 
-- [[bash]]
-  - [[alias|bash-alias]]
-  - [[bashrc|bash-bashrc]]
 - [[docker]]
   - [[compose|docker-compose]]
 - [[GIT|tools-git]]
-- [[Java]]
-  - [[spring|java-spring]]
+- [[java]]
 - [[ruby]]
-- [[SSH]]
-- [[VI]]
+- [[shell]]
+- [[ssh]]
+- [[vi]]
 
 https://pages.github.com/
 
