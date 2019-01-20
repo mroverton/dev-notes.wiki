@@ -1,0 +1,9 @@
+# terraform
+
+```
+terraform apply -input=false -auto-approve
+terraform taint -module=pruf_qa.host aws_instance.host
+tf show |grep -A2 'aws_iam_access_key.user_file_'
+terraform state rm module.EzFeedFeedWorker
+tf destroy -force -refresh=false # when bucket is already gone
+```
