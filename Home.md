@@ -12,6 +12,8 @@
 - [[SSH]]
 - [[VI]]
 
-[GitHubPages](https://mroverton.github.io/dev-notes/index.html)
+https://pages.github.com/
+
+[MyGitHubPages](https://mroverton.github.io/dev-notes/index.html)
 
 [GitHub Help](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
