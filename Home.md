@@ -6,7 +6,7 @@
 - [[python]]
 - [[go|lang go]]
 ## Coding
-- [[datetime]]
+- [[date-and-time]]
 ## Virtual
 - [[docker]]
 ## Cloud
