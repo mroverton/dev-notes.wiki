@@ -1,5 +1,7 @@
 # Date and Time Manipulation
 
+- Never forget there are two dates at all times!
+
 ## Convert text from one timezone to another
 ```
 TZ="UTC" date --date='TZ="America/Los_Angeles" 2014-09-21 22:00:06' '+%Y-%m-%d %T' # linux
