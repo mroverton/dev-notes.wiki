@@ -6,6 +6,12 @@
 ```
 [[BASH Alias]] -- [[BASH bashrc]]
 
+## Exit on Error
+```
+#! /bin/bash -eu
+set -o pipefail
+```
+
 ## Run command as user that does not have a shell
 ```
 su - -s /bin/bash tomcat8
