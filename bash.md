@@ -11,7 +11,12 @@
 #! /bin/bash -eu
 set -o pipefail
 ```
-
+## Local Variables
+```
+func() {
+  local arg1="${1}"
+  local x="${2%/}"
+```
 ## Run command as user that does not have a shell
 ```
 su - -s /bin/bash tomcat8
