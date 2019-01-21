@@ -16,7 +16,7 @@
 - [[ssh]]
 - [[web]]
 ## Editors
-- [[vi|tools-vi]]
+- [[vi|edit-vi]]
 ## GitHub
 - https://pages.github.com/
 - [MyGitHubPages](https://mroverton.github.io/dev-notes/index.html)
