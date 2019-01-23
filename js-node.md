@@ -1,4 +1,11 @@
-# Node
+# NodeJS Notes
+
+## Init
+- [Build Chat with odi](https://medium.com/@dantsk/building-chat-with-odi-node-js-e77ecd3891b2)
+```
+npm init -y
+tsc --init
+```
 ```
 # Update node and global utils
 nvm install --lts
