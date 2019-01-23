@@ -27,3 +27,8 @@ nc -v -z -w1 192.168.1.135 3306
 # Linux listening Ports
 ss -nlt
 ```
+
+# Get my IP
+```
+GETIPADDR="dig +short myip.opendns.com @resolver1.opendns.com"
+```
