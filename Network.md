@@ -11,6 +11,8 @@ sudo killall -HUP mDNSResponder;sudo killall mDNSResponderHelper;sudo dscacheuti
 # tcpdump
 ```
 tcpdump -ni en0 'tcp[tcpflags] & (tcp-syn|tcp-fin) != 0'
+tcpdump -i eno2 ether host 'xx:xx:xx:xx:xx:xx'
+tcpdump -i eno2 ip host \( 1.2.3.4 or  4.3.2.1 \)
 ```
 
 ```
