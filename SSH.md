@@ -10,7 +10,7 @@ ssh -A ... or add ForwardAgent yes to ~/.ssh/config
 ssh-keygen -f ~/.ssh/myfile.pem
 
 # get public key from pem file
-ssh-keygen -y -f prod-dairy.pem |pbcopy
+ssh-keygen -y -f myprod.pem |pbcopy
 
 ```
 
