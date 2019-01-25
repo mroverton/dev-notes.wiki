@@ -65,4 +65,21 @@ ssh -vnNT -L localhost:27019:10.1.4.16:27017 mongo-prod # -f to bg
 export TARGET_IP=
 ssh -v -nNT -L localhost:8080:$TARGET_IP:80 u@gw
 ```
+### Reverse
+- Install user pub key to authorized_keys on target
+```
+ssh-keygen -y -f user.pem |pbcopy
+cat >> .ssh/authorized_keys
+(paste and ctrl-d)
+```
+- Reverse from target to proxy host
+```
+ssh -nNT -R 19999:localhost:22 r-proxy
+```
+- Login from proxy
+```
+ssh -p 19999 -i user.pem user@localhost
+```
+
+
 
