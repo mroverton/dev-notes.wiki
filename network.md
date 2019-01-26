@@ -3,6 +3,10 @@
 curl -v ipv4.icanhazip.com
 curl -v -6 ipv6.icanhazip.com
 ```
+# Vendor lookup from mac-addr
+```
+for i in $(cat mac-addrs ); do echo $i; curl https://api.macvendors.com/$i; echo; sleep 2; done
+```
 # DNS flush
 ```
 # apple
