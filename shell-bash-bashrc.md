@@ -1,5 +1,5 @@
 - [[home]]
-- [[bash]]
+- [[bash|shell-bash]]
 
 
 ```
