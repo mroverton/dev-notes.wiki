@@ -1,3 +1,6 @@
+- [[home]]
+- [[linux]]
+
 # systemd
 ```
 sudo vim /etc/systemd/system/disable-transparent-huge-pages.service
