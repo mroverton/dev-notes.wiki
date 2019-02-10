@@ -10,7 +10,7 @@
 ## Virtual
 - [[docker]]
 ## Cloud
-- [[aws]]
+- [[aws|cloud-aws]]
 ## Util
 - [[shell]] - BASH, ...
 - [[tools]] - GIT, AWK, ...
