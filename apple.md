@@ -1,3 +1,5 @@
+- [[home]]
+
 # Apple Notes
 - [[brew|apple-brew]]
 - [[finder|apple-finder]]
