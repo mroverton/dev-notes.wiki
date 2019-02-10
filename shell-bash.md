@@ -1,5 +1,6 @@
 - [[home]]
-- [[alias|shell-bash-aliases]]
+- [[alias|shell-bash-alias]]
+- [[bashrc|shell-bash-bashrc]]
 
 # BASH Notes
 ```
