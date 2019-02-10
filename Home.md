@@ -1,11 +1,8 @@
 # Welcome to my dev-notes wiki!
 - [[apple]]
 - [[build]]
-## Languages
-- [[java]]
-- [[ruby]]
-- [[python]]
-- [[go|lang go]]
+- [[lang]]
+
 ## Coding
 - [[date-and-time]]
 ## Virtual
