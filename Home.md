@@ -13,7 +13,7 @@
 - [[web]]
 
 ## Coding
-- [[date-and-time]]
+- [[Date and Time|code-date-and-time]]
 
 ## GitHub
 - https://pages.github.com/
