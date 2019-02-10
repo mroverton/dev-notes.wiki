@@ -9,3 +9,11 @@
 echo $VAL |pbcopy
 pbcopy < ~/.ssh/id_rsa.pub
 ```
+
+### Misc
+```
+ps auxww
+
+# Full listing prep
+pgrep -al search-string
+```
