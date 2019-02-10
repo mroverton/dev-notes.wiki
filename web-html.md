@@ -28,3 +28,5 @@ echo |openssl s_client -connect localhost:443
 </body>
 </html>
 ```
+## Links
+- [bash href](https://www.w3.org/TR/html5/document-metadata.html#the-base-element)
