@@ -1,5 +1,6 @@
-# Ruby Notes
-## Links
+- [[home]]
+- [[rails]]
+
 - http://ruby-doc.org/
 
 ## Add this comment to top of ruby file.
