@@ -1,4 +1,10 @@
+- [[home]]
+- [[tools]]
+
 # jq
+- https://stedolan.github.io/jq/
+- https://stedolan.github.io/jq/manual/
+
 ```
 jq '{ user: .username, email: (.attributes[] | select(.name == "email") |.value)}'
 
