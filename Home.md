@@ -1,23 +1,20 @@
 # Welcome to my dev-notes wiki!
 - [[apple]]
 - [[build]]
-- [[lang]]
-
-## Coding
-- [[date-and-time]]
-## Virtual
+- [[cloud]]
+- [[database|db]]
 - [[docker]]
-## Cloud
-- [[aws|cloud-aws]]
-## Util
+- [[editors|edit]]
+- [[languages|lang]]
 - [[shell]] - BASH, ...
 - [[tools]] - GIT, AWK, ...
-## Network
 - [[network]]
 - [[ssh]]
 - [[web]]
-## Editors
-- [[vi|edit-vi]]
+
+## Coding
+- [[date-and-time]]
+
 ## GitHub
 - https://pages.github.com/
 - [MyGitHubPages](https://mroverton.github.io/dev-notes/index.html)
