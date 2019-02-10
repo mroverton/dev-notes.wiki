@@ -1,4 +1,5 @@
-[cloud]
+- [[home]]
+- [[cloud]]
 
 # terraform
 
