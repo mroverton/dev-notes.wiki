@@ -1,6 +1,8 @@
+- [[home]]
+- [[lang]]
 # Java notes
 
-[[Spring|Java-Spring]]
+[[Spring|lang-java-spring]]
 
 ## jstatd in openjdk:8-alpine container
 ```
