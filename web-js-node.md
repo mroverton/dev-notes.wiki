@@ -1,3 +1,5 @@
+- [[home]]
+- [[web]]
 # NodeJS Notes
 
 ## Init
