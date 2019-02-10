@@ -1,3 +1,6 @@
+- [[home]]
+- [[linux]]
+
 # Ubuntu Notes
 
 ## apt notes
