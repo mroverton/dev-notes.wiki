@@ -1,3 +1,7 @@
+- [[home]]
+- [[bash]]
+
+
 ```
 #export LC_ALL=C
 export PAGER=less
