@@ -1,3 +1,5 @@
+- [[home]]
+- [[bash|shell-bash]]
 
 ```
 alias ,,a='set-aws-creds.sh'
