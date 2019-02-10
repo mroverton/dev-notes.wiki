@@ -6,10 +6,11 @@
 - [[docker]]
 - [[editors|edit]]
 - [[languages|lang]]
+- [[linux]]
 - [[shell]] - BASH, ...
 - [[tools]] - GIT, AWK, ...
-- [[network]]
-- [[ssh]]
+- [[network|net]]
+- [[ssh|net-ssh]]
 - [[web]]
 
 ## Coding
