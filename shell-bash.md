@@ -8,7 +8,6 @@
 [ -e ~/.bash/bashrc ] && . ~/.bash/bashrc
 [ -e ~/.bash/aliases.sh ] && . ~/.bash/aliases.sh
 ```
-[[BASH Alias]] -- [[BASH bashrc]]
 
 ## Exit on Error
 ```
