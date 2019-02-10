@@ -1,5 +1,6 @@
 # Python Notes
-
+## Docs
+(Python3 Tutorial)[https://docs.python.org/3/tutorial/index.html]
 ## Paths
 ```
 print "\n".join(sys.path)
