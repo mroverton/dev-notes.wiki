@@ -1,2 +1,2 @@
-[[home]]
-[[ruby]]
+- [[home]]
+- [[ruby]]
