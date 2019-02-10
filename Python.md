@@ -1,7 +1,10 @@
 # Python Notes
 ## Docs
+- https://docs.python.org/3.7/index.html
 - [Python3 Tutorial](https://docs.python.org/3/tutorial/index.html)
 - [Types](https://docs.python.org/3.7/library/stdtypes.html)
+- [Standard Lib](https://docs.python.org/3.7/library/index.html)
+
 ## Paths
 ```
 print "\n".join(sys.path)
