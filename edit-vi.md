@@ -1,3 +1,6 @@
+- [[home]]
+- [[edit]]
+
 # VI Notes
 
 ```
