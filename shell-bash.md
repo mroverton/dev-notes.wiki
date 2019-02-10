@@ -1,3 +1,6 @@
+- [[home]]
+- [[alias|shell-bash-aliases]]
+
 # BASH Notes
 ```
 # sample shared .bashrc
