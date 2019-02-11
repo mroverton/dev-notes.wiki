@@ -1,4 +1,4 @@
 - [[home]]
 - [[jenkins|build-jenkins]]
-- [[make|tools-make]]
+- [[make|build-make]]
 - [[maven|build-maven]]
