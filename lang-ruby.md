@@ -5,6 +5,12 @@
 
 - http://ruby-doc.org/
 
+## Unbuffered output
+```
+$stdout.sync = true
+$stderr.sync = true
+```
+
 ## Add this comment to top of ruby file.
 ```
 encoding: utf-8
