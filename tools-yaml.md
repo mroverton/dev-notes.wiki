@@ -1,0 +1,12 @@
+
+
+defaults: &defaults
+  item: value
+
+default-more: &defaults-more
+  <<: *defaults
+  item: override
+
+use-em:
+  <<: *defaults-more
+  another: val
