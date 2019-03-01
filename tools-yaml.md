@@ -1,5 +1,7 @@
 
 
+# Use templates
+```
 defaults: &defaults
   item: value
 
@@ -10,3 +12,4 @@ default-more: &defaults-more
 use-em:
   <<: *defaults-more
   another: val
+```
