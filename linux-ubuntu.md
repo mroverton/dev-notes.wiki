@@ -30,6 +30,10 @@ server 1.amazon.pool.ntp.org
 server 2.amazon.pool.ntp.org
 server 3.amazon.pool.ntp.org
 timedatectl
+
+ntpq -p
+
+service ntp restart
 ```
 
 ```
