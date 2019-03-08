@@ -1,4 +1,4 @@
-- [tools]
+- [[tools]]
 
 # Apache Benchmarking tool
 ```
