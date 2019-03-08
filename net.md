@@ -43,3 +43,4 @@ GETIPADDR="dig +short myip.opendns.com @resolver1.opendns.com"
 ### Monitoring tools
 - darkstat
 - iptraf
+- iperf -P
