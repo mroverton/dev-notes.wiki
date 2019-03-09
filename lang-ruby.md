@@ -140,3 +140,7 @@ rr g controller hello_angular index
 require 'securerandom'
 SecureRandom.hex(32)
 ```
+
+# Version manager
+- Use [[asdf|tools asdf]] instead
+- https://github.com/rbenv/rbenv
