@@ -1,6 +1,9 @@
 [[tools]]
+[[ruby|lang ruby]]
+[[python|lang python]]
+[[java|lang java]]
 
-https://github.com/asdf-vm
+- https://github.com/asdf-vm
 
 ```
 # after pip install of awscli
