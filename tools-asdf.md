@@ -1,7 +1,7 @@
 [[tools]]
-[[ruby|lang ruby]]
-[[python|lang python]]
-[[java|lang java]]
+- [[ruby|lang ruby]]
+- [[python|lang python]]
+- [[java|lang java]]
 
 - https://github.com/asdf-vm
 
