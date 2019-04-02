@@ -33,3 +33,14 @@ aws --profile myprod s3api get-bucket-policy --bucket bname |jq '.Policy | fromj
 # All files sorted
 aws s3 ls --human-readable --recursive s3://bname/|sort|tee s3-files.sorted
 ```
+
+# Pull all CloudWatch logs
+```
+for g in $(awslogs groups |grep interest); do 
+  echo '-------'
+  echo $g
+  awslogs get $g ALL -s6h
+
+done|tee 2019-04-02-my.logs
+
+```
