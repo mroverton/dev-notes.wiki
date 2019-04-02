@@ -5,8 +5,10 @@
 
 ## CLI Tools
 ```
-pip install aws-cli
+pip install awscli
 pip install aws-shell
+pip install awslogs
+pip install apilogs
 ```
 
 ## S3 config
