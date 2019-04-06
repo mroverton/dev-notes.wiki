@@ -8,3 +8,6 @@ ng new myapp --routing --style=scss
 
 ## AWS Amplify
 - https://aws-amplify.github.io/docs/js/angular
+
+## Angular Console
+- https://angularconsole.com
