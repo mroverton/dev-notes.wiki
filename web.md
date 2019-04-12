@@ -7,3 +7,9 @@
 - https://codepen.io/
 - https://jsfiddle.net/
 - https://glitch.com/
+
+## Nrwl Nx
+- https://nrwl.io/products
+
+## PrimeNG
+- https://www.primefaces.org/primeng/
