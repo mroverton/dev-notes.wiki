@@ -75,7 +75,8 @@ cat >> .ssh/authorized_keys
 - Reverse from target to proxy host
 ```
 ssh -nNT -R 19999:localhost:22 r-proxy
-ssh -vnNT -R \*:8080:localhost:8080 u # bind to interface. requires mode to server. see below.
+# bind to external interface. requires modification to server. see below.
+ssh -vnNT -R \*:8080:localhost:8080 u 
 ```
 - Login from proxy
 ```
@@ -88,4 +89,3 @@ vi /etc/ssh/sshd_config
 # Allow reverse proxy to bind to 0.0.0.0
 GatewayPorts yes
 ```
-
