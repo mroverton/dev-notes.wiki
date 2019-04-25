@@ -89,3 +89,7 @@ vi /etc/ssh/sshd_config
 # Allow reverse proxy to bind to 0.0.0.0
 GatewayPorts yes
 ```
+- If backgrounded, you can find the process with
+```
+ps -elf |grep ssh
+```
