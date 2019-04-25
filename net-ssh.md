@@ -61,7 +61,7 @@ Host git-codecommit.*.amazonaws.com
 ### mongo
 ```
 ssh -vnNT -L localhost:27019:10.1.4.16:27017 mongo-prod # -f to bg
-
+ssh -vnNT -R \*:8080:localhost:8080 u # bind to interface. requires mode to server. see below.
 export TARGET_IP=
 ssh -v -nNT -L localhost:8080:$TARGET_IP:80 u@gw
 ```
@@ -80,6 +80,11 @@ ssh -nNT -R 19999:localhost:22 r-proxy
 ```
 ssh -p 19999 -i user.pem user@localhost
 ```
-
-
+- If you need to enable binding for external access
+```
+sudo -i
+vi /etc/ssh/sshd_config
+# Allow reverse proxy to bind to 0.0.0.0
+GatewayPorts yes
+```
 
