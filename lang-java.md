@@ -26,3 +26,8 @@ service:jmx:rmi:///jndi/rmi://10.0.0.5:9090/jmxrmi
 -Dcom.sun.management.jmxremote.local.only=false \
 -Djava.rmi.server.hostname=10.0.0.5 -jar my.war
 ```
+
+## Run one-liner scripts
+```
+jrunscript -e "print (javax.crypto.Cipher.getMaxAllowedKeyLength('AES'))"
+```
