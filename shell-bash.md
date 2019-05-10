@@ -41,8 +41,9 @@ versions=( */ )
 versions=( "${versions[@]%/}" ) # add to existing
 ```
 
-## Resolve path to script. Need to play with this
+## Resolve path to script
 ```
+# Need to play with this
 self="$(basename "$BASH_SOURCE")"
 cd "$(dirname "$(readlink -f "$BASH_SOURCE")")"
 ```
@@ -138,4 +139,3 @@ DIR=$(cd $DIR>/dev/null; pwd -P)
 
 ## Tail a file from the beginning
 `tail -0F`
-
