@@ -112,7 +112,7 @@ openssl rand 16 -hex
 node -e "console.log(require('crypto').randomBytes(256).toString('base64'));"
 uuidgen
 pwgen 50 1 -s > passphrase
-
+# Or use KeePassX generator
 ```
 
 ## Sequence
