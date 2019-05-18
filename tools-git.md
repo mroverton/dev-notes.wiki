@@ -43,7 +43,12 @@ git push --mirror new-ref
 ga fa
 ga l ..origin/develop |t
 ```
-
+# Delete tags
+```
+git tag -d tagname # local
+git push -v origin :refs/tags/tagname  # remote
+git push --delete origin YOUR_TAG_NAME # remote
+```
 ## ~/.gitconfig
 ## aliases
 ```
