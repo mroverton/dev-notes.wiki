@@ -48,6 +48,10 @@ ga l ..origin/develop |t
 git tag -d tagname # local
 git push -v origin :refs/tags/tagname  # remote
 git push --delete origin YOUR_TAG_NAME # remote
+
+# sync with remote
+git tag -l | xargs git tag -d
+git fetch --tags
 ```
 ## ~/.gitconfig
 ## aliases
