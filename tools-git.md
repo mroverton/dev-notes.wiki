@@ -36,7 +36,9 @@ release/1.3.0 \
 - Create new repo in BitBucket
 git clone --bare old-ref
 cd old
+git lfs fetch --all # if large-file enabled
 git push --mirror new-ref
+git lfs push --all new-ref # if large-file enabled
 # all git-sha are the same
 
 # working on a feature...What repos need to merge?
