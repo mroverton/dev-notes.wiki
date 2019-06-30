@@ -39,3 +39,8 @@ mvn help:evaluate -Dexpression=project.name | grep "^[^\[]"
 ```
 mvn help:evaluate -Dexpression=project.version | grep "^[^\[]"
 ```
+
+## Get plugin help
+```
+mvn help:describe -Dplugin=pluginname
+```
