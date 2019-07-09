@@ -73,3 +73,5 @@ sysctl -w vm.max_map_count=262144
 
 `docker run --rm alpine df -h`
 
+## Service IP
+`docker inspect --format '{{ .NetworkSettings.IPAddress }}' c1`
