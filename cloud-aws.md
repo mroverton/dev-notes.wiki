@@ -44,3 +44,7 @@ for g in $(awslogs groups |grep interest); do
 done|tee 2019-04-02-my.logs
 
 ```
+# List hosted zones
+```
+aws --profile myprod route53 list-hosted-zones |jq -c '.HostedZones[]|{name:.Name,id:.Id}'
+```
