@@ -44,3 +44,8 @@ mvn help:evaluate -Dexpression=project.version | grep "^[^\[]"
 ```
 mvn help:describe -Dplugin=pluginname
 ```
+
+## Run spring with profiles
+```
+SPRING_PROFILES_ACTIVE=cfg-consul mvn -Dmaven.test.skip=true spring-boot:run
+```
