@@ -41,6 +41,13 @@ git push --mirror new-ref
 git lfs push --all new-ref # if large-file enabled
 # all git-sha are the same
 
+# if you have checked out repo and no longer have access to remote repo...
+cd old-repo
+git push --prune \
+  git@bitbucket.org:xxx/new-repo.git \
+  +refs/remotes/origin/*:refs/heads/* \
+  +refs/tags/*:refs/tags/*
+
 # working on a feature...What repos need to merge?
 ga fa
 ga l ..origin/develop |t
