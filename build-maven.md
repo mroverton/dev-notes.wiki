@@ -8,6 +8,9 @@ http://maven.apache.org/plugins/maven-deploy-plugin/
 http://maven.apache.org/plugins/maven-deploy-plugin/deploy-file-mojo.html
 http://maven.apache.org/maven-release/maven-release-plugin/
 
+## Search for packages
+- http://search.maven.org
+
 ## Skip Tests
 ```
 -Dmaven.test.skip=true will not compile or run tests
