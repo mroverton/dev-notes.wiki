@@ -31,3 +31,22 @@ service:jmx:rmi:///jndi/rmi://10.0.0.5:9090/jmxrmi
 ```
 jrunscript -e "print (javax.crypto.Cipher.getMaxAllowedKeyLength('AES'))"
 ```
+## Main
+```
+class MyClass {
+	public static void main(String[] args) {}
+}
+```
+
+## Thread
+```
+threads[i] = new Thread("Thread_" + some_num) {
+    @Override
+    public void run() {}
+};
+threads[i].start();
+
+for (int i = 0; i < threads.length; i++) {
+    try { threads[i].join(); } catch(InterruptedException ex) {}
+}
+```
