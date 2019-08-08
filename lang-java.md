@@ -50,3 +50,8 @@ for (int i = 0; i < threads.length; i++) {
     try { threads[i].join(); } catch(InterruptedException ex) {}
 }
 ```
+
+# IO
+- Bytes FileInputStream
+- Chars FileReader -> BufferedReader
+        FileWriter -> PrintWriter
