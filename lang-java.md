@@ -55,3 +55,13 @@ for (int i = 0; i < threads.length; i++) {
 - Bytes FileInputStream
 - Chars FileReader -> BufferedReader
         FileWriter -> PrintWriter
+
+
+# Streams
+```
+Files.walk(Paths.get("/path/to/stuff/"))
+     .filter(p -> p.toString().endsWith(".ext"))
+     .map(p -> p.getParent().getParent())
+     .distinct()
+     .forEach(System.out::println);
+```
