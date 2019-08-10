@@ -13,3 +13,15 @@
 
 ## PrimeNG
 - https://www.primefaces.org/primeng/
+
+
+# Hosting
+- https://www.digitalocean.com/
+- https://www.heroku.com/
+- https://www.openshift.com/products/features/technologies/
+- https://cloud.google.com/nodejs/
+- https://azure.microsoft.com/en-us/
+- https://aws.amazon.com/elasticbeanstalk/
+- https://platform.sh/hosting/nodejs
+- https://www.nodechef.com/nodejs-hosting
+- https://www.google.com/search?q=nodejs+hosting
