@@ -17,3 +17,8 @@ ps auxww
 # Full listing prep
 pgrep -al search-string
 ```
+
+### Development
+```
+gem install cocoapods
+```
