@@ -65,3 +65,12 @@ Files.walk(Paths.get("/path/to/stuff/"))
      .distinct()
      .forEach(System.out::println);
 ```
+
+# Read a file
+```
+FileInputStream fstream = new FileInputStream("textfile.txt");
+BufferedReader br = new BufferedReader(new InputStreamReader(fstream));
+String strLine;
+while ((strLine = br.readLine()) != null) { System.out.println (strLine);}
+fstream.close();
+```
