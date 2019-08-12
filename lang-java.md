@@ -64,6 +64,9 @@ Files.walk(Paths.get("/path/to/stuff/"))
      .map(p -> p.getParent().getParent())
      .distinct()
      .forEach(System.out::println);
+
+try (Stream<String> lines = Files.lines(file, Charset.defaultCharset())) { 
+ lines.forEachOrdered(System.out::println); }
 ```
 
 # Read a file
