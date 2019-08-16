@@ -22,6 +22,7 @@
 - https://cloud.google.com/nodejs/
 - https://azure.microsoft.com/en-us/
 - https://aws.amazon.com/elasticbeanstalk/
+- https://www.linode.com
 - https://platform.sh/hosting/nodejs
 - https://www.nodechef.com/nodejs-hosting
 - https://www.google.com/search?q=nodejs+hosting
