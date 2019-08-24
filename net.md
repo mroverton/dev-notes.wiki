@@ -43,6 +43,7 @@ ss -nlt
 ```
 
 # Get my IP
+- http://checkip.amazonaws.com/
 ```
 GETIPADDR="dig +short myip.opendns.com @resolver1.opendns.com"
 ```
