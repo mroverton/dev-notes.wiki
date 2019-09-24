@@ -4,29 +4,29 @@
 
 ## Convert text from one timezone to another
 ```
-TZ="UTC" date --date='TZ="America/Los_Angeles" 2014-09-21 22:00:06' '+%Y-%m-%d %T' # linux
-TZ="America/Los_Angeles" date --date='TZ="UTC" 2014-09-21 22:00:06' '+%Y-%m-%d %T' # linux
-TZ="America/Denver" date --date='TZ="UTC" 00:00:00' '+%Y-%m-%d %T' # linux
-date -j -f "%m-%d-%Y %H:%M:%S %Z" "12-02-2013 23:00:00 America/Los_Angeles" "+%m-%d-%Y %H:%M:%S" # mac
+TZ="UTC"                 date --date='TZ="America/Los_Angeles" 2014-09-21 22:00:06' '+%Y-%m-%d %T' # linux
+TZ="America/Los_Angeles" date --date='TZ="UTC" 2014-09-21 22:00:06' '+%Y-%m-%d %T'                 # linux
+TZ="America/Denver"      date --date='TZ="UTC" 00:00:00' '+%Y-%m-%d %T'                            # linux
+date -j -f "%m-%d-%Y %H:%M:%S %Z" "12-02-2013 23:00:00 America/Los_Angeles" "+%m-%d-%Y %H:%M:%S"   # mac
 ```
 
 ## Date to ms
 ```
-date --date='TZ="America/Los_Angeles" 2014-09-21 23:00:00' '+%s000' # linux
-TZ="America/Los_Angeles" date -j -f "%Y-%m-%d %T" "2014-03-12 23:00:00" "+%s000" # mac
+date --date='TZ="America/Los_Angeles" 2014-09-21 23:00:00' '+%s000'               # linux
+TZ="America/Los_Angeles" date -j -f "%Y-%m-%d %T" "2014-03-12 23:00:00" "+%s000"  # mac
 ```
 
 ## Convert milliseconds to date
 ```
-# mac
-TZ="America/Los_Angeles" date -r `expr 1366727538749 '/' 1000`
-# linux
-date date=@<seconds>
+TZ="America/Los_Angeles" date -r `expr 1366727538749 '/' 1000`  # mac
+
+date date=@<seconds> # linux
+
 
 # mac
 TZ=America/Los_Angeles date -r 1390948560
-TZ=America/Denver date -r 1390948560
-TZ=UTC date -r 1390948560
+TZ=America/Denver      date -r 1390948560
+TZ=UTC                 date -r 1390948560
 ```
 
 ## Various formatting

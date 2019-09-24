@@ -6,15 +6,17 @@
 
 ## jstatd in openjdk:8-alpine container
 ```
-cat > /jstatd.all.policy
+cat > /jstatd.all.policy <<EOF
 grant codebase "file:${java.home}/../lib/tools.jar" {
    permission java.security.AllPermission;
 };
+EOF
 jstatd -p 55000 -J-Djava.security.policy=/jstatd.all.policy
 jstatd -p 55000 -J-Djava.security.policy=$(echo 'grant codebase "file:${java.home}/../lib/tools.jar" {permission java.security.AllPermission;};')
 jconsole
 service:jmx:rmi:///jndi/rmi://10.0.0.5:9090/jmxrmi
 ```
+
 ## sample docker-compose setup
 ```
   svc1:
@@ -24,13 +26,15 @@ service:jmx:rmi:///jndi/rmi://10.0.0.5:9090/jmxrmi
 -Dcom.sun.management.jmxremote.ssl=false \
 -Dcom.sun.management.jmxremote.authenticate=false \
 -Dcom.sun.management.jmxremote.local.only=false \
--Djava.rmi.server.hostname=10.0.0.5 -jar my.war
+-Djava.rmi.server.hostname=10.0.0.5 \
+-jar my.war
 ```
 
 ## Run one-liner scripts
 ```
 jrunscript -e "print (javax.crypto.Cipher.getMaxAllowedKeyLength('AES'))"
 ```
+
 ## Main
 ```
 class MyClass {
@@ -68,6 +72,7 @@ Files.walk(Paths.get("/path/to/stuff/"))
 try (Stream<String> lines = Files.lines(file, Charset.defaultCharset())) { 
  lines.forEachOrdered(System.out::println); }
 ```
+
 
 # Read a file
 ```
