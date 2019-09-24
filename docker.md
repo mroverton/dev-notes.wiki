@@ -44,7 +44,7 @@ docker volume rm $(docker volume ls -qf dangling=true)
 docker image prune --filter "dangling=true"
 
 # dead process remover
-docker images |grep ' ' |awk '{print $3}' |sort -u |xargs -n 1 docker rmi
+docker images |grep ' '   |awk '{print $3}' |sort -u |xargs -n 1 docker rmi
 docker images |egrep '^7' |awk '{print $3}' |sort -u |xargs docker rmi # remove ECR images
 docker images |egrep '^7' |grep -v 1.2.0.36 |awk '{print $3}'|sort -u |xargs docker rmi
 docker images |egrep '^7' |egrep -v '1.2.0.36|1.3.0-SNAPSHOT|latest' |awk '{print $3}'|sort -u |xargs docker rmi

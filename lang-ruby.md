@@ -76,11 +76,12 @@ gem install ruby-debug-ide --version '0.6.1.beta9'
 ## Disable docs on gem install
 https://stackoverflow.com/questions/1381725/how-to-make-no-ri-no-rdoc-the-default-for-gem-install
 ```
--N option
+-N # cli option
 cat > ~/.gemrc <<EOF
 gem: --no-rdoc --no-ri
 EOF
 ```
+
 ## print backtraces
 ```
 begin
@@ -128,6 +129,7 @@ cat or echo x |ruby -ne 'print $_.gsub(/\e\[[\d\;]*m/,"");'
 ```
 puts URI.unescape get_user_policy( user_name:'jenkins.lambdas', policy_name:'jenkins-lambdas').policy_document
 ```
+
 ## plumb the view
 ```
 rr g controller hello_angular index
