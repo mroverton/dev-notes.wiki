@@ -13,8 +13,8 @@ http://maven.apache.org/maven-release/maven-release-plugin/
 
 ## Skip Tests
 ```
--Dmaven.test.skip=true will not compile or run tests
--DskipTests will compile but not run tests
+-Dmaven.test.skip=true # will not compile or run tests
+-DskipTests            # will compile but not run tests
 ```
 
 ## Check versions 
