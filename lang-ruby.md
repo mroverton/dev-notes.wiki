@@ -60,7 +60,7 @@ puts "Hello world!"
 # do
 # this
 
-
+# read data from __END__ with DATA.each_line
 __END__
 
 But all forgot there is another option.
