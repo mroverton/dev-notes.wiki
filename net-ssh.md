@@ -16,6 +16,11 @@ ssh-keygen -y -f myprod.pem |pbcopy
 
 ## SSH Config file snipets
 ```
+Host host-beyond-bastion
+    HostName 10.x.x.x
+    User ec2-user
+    IdentityFile ~/.ssh/EngProd-Admin.pem
+    ProxyCommand ssh bastion -W %h:%p
 # ----------
 Host a alias list # valid for ssh, scp, rsync and others
     HostName fqdn or IP
