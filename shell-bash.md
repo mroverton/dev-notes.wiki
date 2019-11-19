@@ -139,3 +139,10 @@ DIR=$(cd $DIR>/dev/null; pwd -P)
 
 ## Tail a file from the beginning
 `tail -0F`
+
+
+## Sample xargs
+```
+echo webserver loadbalancer database | tr ' ' '\n' \
+| xargs -I % -P 3 bash -c 'ansible-playbook $1.yml' -- %
+```
