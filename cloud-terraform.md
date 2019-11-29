@@ -1,7 +1,9 @@
 - [[home]]
 - [[cloud]]
-
-# terraform
+---
+# Terraform
+- https://www.terraform.io/docs/index.html
+- https://registry.terraform.io/
 
 ```
 terraform apply -input=false -auto-approve
