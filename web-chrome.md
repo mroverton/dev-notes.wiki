@@ -1,3 +1,5 @@
+- [[web]]
+---
 # Chrome
 ```
 chrome://settings/passwords

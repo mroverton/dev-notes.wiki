@@ -1,3 +1,5 @@
+- [[lang-java]]
+---
 # Spring notes
 - https://spring.io/
 - https://start.spring.io/

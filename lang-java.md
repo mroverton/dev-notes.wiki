@@ -1,5 +1,6 @@
 - [[home]]
 - [[lang]]
+---
 # Java notes
 
 [[Spring|lang-java-spring]]

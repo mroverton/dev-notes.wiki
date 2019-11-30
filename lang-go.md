@@ -1,5 +1,6 @@
 - [[home]]
 - [[lang]]
+---
 # GoLang
 - https://golang.org/
 

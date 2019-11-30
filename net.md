@@ -1,6 +1,6 @@
 - [[home]]
 - [[ssh|net-ssh]]
-
+---
 # Networking
 ```
 curl -v ipv4.icanhazip.com

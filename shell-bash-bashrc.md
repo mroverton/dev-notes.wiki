@@ -1,6 +1,6 @@
 - [[home]]
 - [[bash|shell-bash]]
-
+---
 
 ```
 #export LC_ALL=C

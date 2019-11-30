@@ -1,5 +1,5 @@
 - [[docker]]
-***
+---
 # Docker Compose Notes
 ```
 alias dc=docker-compose

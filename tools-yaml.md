@@ -1,5 +1,5 @@
-
-
+[[tools]]
+---
 # Use templates
 ```
 defaults: &defaults

@@ -1,6 +1,6 @@
 - [[home]]
 - [[build]]
-
+---
 http://docs.codehaus.org/display/MAVENUSER/Multi-modules+projects
 http://docs.codehaus.org/display/MAVENUSER/Dependency+Mechanism
 http://www.ibm.com/developerworks/java/library/j-5things13/index.html

@@ -1,7 +1,6 @@
 - [[CSS|web-css]]
 - [[JS|web-js]]
-***
-
+---
 # HTML
 ## Ref
 - https://developer.mozilla.org/en-US/docs/Glossary/HTML

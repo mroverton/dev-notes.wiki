@@ -1,6 +1,6 @@
 - [[home]]
 - [[lang]]
-
+---
 # Python Notes
 ## Docs
 - https://docs.python.org/3.7/index.html

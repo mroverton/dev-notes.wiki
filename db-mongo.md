@@ -1,3 +1,5 @@
+[[db]]
+---
 ```
 mongodump --db dname --out `date '+%Y-%m-%d-mongo-'``hostname`
 mongorestore --db dname --drop
