@@ -1,9 +1,8 @@
-- [[home]]
 - [[lang]]
-
-- [[rails|lang-ruby-rails]]
 ---
-
+## Rails
+- [[rails|lang-ruby-rails]]
+## Docs
 - http://ruby-doc.org/
 
 ## Unbuffered output
