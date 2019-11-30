@@ -143,6 +143,8 @@ require 'securerandom'
 SecureRandom.hex(32)
 ```
 
-# Version manager
+# Version managers
+Look here to find different implementations 
 - Use [[asdf|tools asdf]] instead
 - https://github.com/rbenv/rbenv
+- https://rvm.io/
