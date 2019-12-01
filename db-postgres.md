@@ -1,3 +1,6 @@
+[[db]]
+---
+
 # Postgres Notes
 
 ## Start/Stop MacOS service
