@@ -51,6 +51,14 @@ aws --profile myprod route53 list-hosted-zones |jq -c '.HostedZones[]|{name:.Nam
 ```
 
 # Get Account ID
+https://docs.aws.amazon.com/IAM/latest/UserGuide/console_account-alias.html
 ```
 aws sts get-caller-identity --query Account --output text
 ```
+
+# Retrieving Instance Metadata
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instancedata-data-retrieval.html
+```
+curl http://169.254.169.254/latest/meta-data/
+```
+
