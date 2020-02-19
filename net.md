@@ -7,6 +7,12 @@ curl -v ipv4.icanhazip.com
 curl -v -6 ipv6.icanhazip.com
 ```
 
+# curl
+```
+curl -fsSL <url> | bash
+
+```
+
 # populate arp tables
 ```
 nmap -T5 -n -sn x.x.x.0/24
