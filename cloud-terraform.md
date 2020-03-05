@@ -16,3 +16,8 @@ tf destroy -force -refresh=false # when bucket is already gone
 ```
 terraform graph | dot -Tpdf > tf-graph.pdf
 ```
+## Debugging
+https://www.terraform.io/docs/internals/debugging.html
+```
+export TF_LOG=DEBUG
+```
