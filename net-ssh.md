@@ -70,7 +70,7 @@ Host git-codecommit.*.amazonaws.com
 ssh -vnNT -L localhost:27019:10.1.4.16:27017 mongo-prod # -f to bg
 
 export TARGET_IP=
-ssh -v -nNT -L localhost:8080:$TARGET_IP:80 u@gw
+ssh -vnNT -L localhost:8080:$TARGET_IP:80 u@gw
 ```
 ### Reverse
 - Install user pub key to authorized_keys on target

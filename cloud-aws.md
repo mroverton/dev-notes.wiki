@@ -62,3 +62,13 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instancedata-data-retrieval.
 curl http://169.254.169.254/latest/meta-data/
 ```
 
+# UserData
+```
+cd /var/lib/cloud/instances/i-xxx/user-data.txt
+
+# logs
+less /var/log/cloud-init.log
+journalctl -xu cloud-final -f
+
+
+```
