@@ -10,6 +10,7 @@
 ## Check SSL Certs
 ```
 echo |openssl s_client -connect localhost:443
+echo |openssl s_client -host hostname.com -port 443
 ```
 ## sample index.html
 ```
