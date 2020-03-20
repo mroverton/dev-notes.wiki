@@ -69,6 +69,8 @@ cd /var/lib/cloud/instances/i-xxx/user-data.txt
 # logs
 less /var/log/cloud-init.log
 journalctl -xu cloud-final -f
-
-
 ```
+
+# EKS
+## aws-iam-authenicator
+- https://github.com/kubernetes-sigs/aws-iam-authenticator
