@@ -123,7 +123,15 @@ for i in `seq 1 5`;do x; done
 ```
 
 ## list completions
-`complete`
+```
+complete #list
+complete -F _asdf b # assign to function
+```
+
+# load from tools like eksctl
+```
+. <(eksctl completion bash)
+```
 
 ## Base dir
 ```
