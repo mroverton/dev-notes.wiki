@@ -50,11 +50,14 @@ traceroute -n -w 1 10.182.200.100
 ```
 echo X | telnet -e X 192.168.1.135 3306
 nc -v -z -w1 192.168.1.135 3306
+nc -vz email-smtp.us-east-1.amazonaws.com 587 # 25, 465
 ```
 
 # Linux listening Ports
 ```
 ss -nlt
+# which process listening
+lsof -ni ':80'
 ```
 
 # Get my IP
