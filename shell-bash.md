@@ -114,7 +114,11 @@ node -e "console.log(require('crypto').randomBytes(256).toString('base64'));"
 uuidgen
 pwgen 50 1 -s > passphrase
 # Or use KeePassX generator
+
+ruby -rsecurerandom -e 'puts SecureRandom.hex(32)'
+
 ```
+https://www.random.org/passwords/?num=2&len=20&format=html&rnd=new
 
 ## Sequence
 ```
