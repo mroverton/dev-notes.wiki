@@ -21,3 +21,40 @@ https://www.terraform.io/docs/internals/debugging.html
 ```
 export TF_LOG=DEBUG
 ```
+
+
+## Providers
+```
+terraform {
+  required_version = "~> 0.12"
+  required_providers {
+    aws      = "~> 2.58"
+    spotinst = "~> 1.14"
+    rancher2 = "~> 1.8"
+    local    = "~> 1.2"
+    null     = "~> 2.1"
+    template = "~> 2.1"
+    random   = "~> 2.2"
+    external = "~> 1.2"
+  }
+  backend "s3" {
+    bucket                  = "mybucketforstate"
+    key                     = "path/1/2/myenv.tstate"
+    shared_credentials_file = "~/.aws/somefile"
+    profile                 = "profile2"
+    region                  = "us-east-1"
+    dynamodb_table          = "terraform-remote-state-table"
+  }
+}
+
+data "terraform_remote_state" "shared" {
+  backend = "s3"
+  config = {
+    bucket  = "bname"
+    key     = "key/myenv.tstate"
+    shared_credentials_file = "~/.aws/somefile"
+    profile = "myprofile"
+    region  = "us-east-1"
+  }
+}
+```
