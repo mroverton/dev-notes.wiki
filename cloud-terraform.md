@@ -4,10 +4,10 @@
 # Terraform
 - https://www.terraform.io/docs/index.html
 - https://registry.terraform.io/
-- https://www.terraform.io/docs/configuration/functions/format.html String functions
-- https://www.terraform.io/docs/configuration/functions/merge.html Collection functions
-- https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations
-- https://www.terraform.io/docs/providers/aws/r/instance.html
+- [String functions](https://www.terraform.io/docs/configuration/functions/format.html)
+- [Collection functions](https://www.terraform.io/docs/configuration/functions/merge.html)
+- [life-cycle](]https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations)
+- [AWS Instance](https://www.terraform.io/docs/providers/aws/r/instance.html)
 
 ```
 terraform apply -input=false -auto-approve
