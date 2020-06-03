@@ -2,6 +2,7 @@
 - [[tools]]
 ---
 # GIT Notes
+- https://git-scm.com/docs
 ```
 git fetch origin
 git pull origin master
