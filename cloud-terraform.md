@@ -103,6 +103,10 @@ resource "random_string" "suffix" {
   special = false
 }
 ```
+## Read a File
+```
+userdata = file("userdata.sh")
+```
 
 ## Read JSON File
 ```
