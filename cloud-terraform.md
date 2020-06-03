@@ -8,7 +8,7 @@
 - [Collection functions](https://www.terraform.io/docs/configuration/functions/merge.html)
 - [life-cycle](https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations)
 - [AWS Instance](https://www.terraform.io/docs/providers/aws/r/instance.html)
-
+- [Examples from EKS](https://github.com/terraform-aws-modules/terraform-aws-eks/blob/master/workers.tf)
 ```
 terraform apply -input=false -auto-approve
 terraform taint -module=pruf_qa.host aws_instance.host
