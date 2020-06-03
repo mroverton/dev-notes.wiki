@@ -76,4 +76,14 @@ locals {
     )
   ]
 }
+# apply
+...
+  dynamic "tags" {
+    for_each = local.tags_kv_master[*]
+    content {
+      key   = tags.value["key"]
+      value = tags.value["value"]
+    }
+  }
+...
 ```
