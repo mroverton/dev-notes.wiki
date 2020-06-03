@@ -58,3 +58,10 @@ data "terraform_remote_state" "shared" {
   }
 }
 ```
+
+## Module call with branch
+```
+module "some-mod" {
+  source = "git::http://repo.server.com/terraform-mods/repo.git//my-mod?ref=branchname"
+```
+
