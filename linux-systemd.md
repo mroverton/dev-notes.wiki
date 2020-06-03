@@ -21,4 +21,20 @@ systemctl status disable-transparent-huge-pages
 systemctl daemon-reload # after editing a file
 
 systemctl daemon-reload
+
+
+sudo systemctl edit --full atlantis.service
+
+[Unit]
+Description=My Server
+Requires=network.target
+After=syslog.target network.target
+[Service]
+Type=simple
+ExecStart=/home/x/bin/x serve \
+--var-url="https://x.domain.net"
+User=user1
+[Install]
+WantedBy=multi-user.target
+
 ```
