@@ -103,3 +103,14 @@ resource "random_string" "suffix" {
   special = false
 }
 ```
+
+## Read JSON File
+```
+locals {
+  json_data = jsondecode(file("~/.aws/myfile.json"))
+}
+provider "xxx" {
+  token   = local.json_data.token
+  secret = local.json_data.secret
+}
+```
