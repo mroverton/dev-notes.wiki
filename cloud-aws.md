@@ -74,3 +74,7 @@ journalctl -xu cloud-final -f
 # EKS
 ## aws-iam-authenicator
 - https://github.com/kubernetes-sigs/aws-iam-authenticator
+```
+aws eks get-token --cluster-name xxx
+```
+
