@@ -48,6 +48,7 @@ terraform {
   }
 }
 
+# Read state from another run
 data "terraform_remote_state" "shared" {
   backend = "s3"
   config = {
