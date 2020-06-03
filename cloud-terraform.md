@@ -65,3 +65,15 @@ module "some-mod" {
   source = "git::http://repo.server.com/terraform-mods/repo.git//my-mod?ref=branchname"
 ```
 
+## Convert k/v to key/value
+```
+locals {
+  tags_kv_master = [
+    for item in keys(local.tags_master) :
+    map(
+      "key", item,
+      "value", element(values(local.tags_master), index(keys(local.tags_master), item))
+    )
+  ]
+}
+```
