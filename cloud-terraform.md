@@ -114,3 +114,17 @@ provider "xxx" {
   secret = local.json_data.secret
 }
 ```
+
+
+## Run a script
+```
+resource "null_resource" "script" {
+
+  provisioner "local-exec" {
+    command = <<EOT
+aws --profile ${var.aws-profile} eks update-cluster-config --name ${data.acluster.cluster.name} \
+--resources-vpc-config endpointPublicAccess=false,endpointPrivateAccess=true
+EOT
+  }
+}
+```
