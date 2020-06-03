@@ -6,6 +6,7 @@
 - https://registry.terraform.io/
 - https://www.terraform.io/docs/configuration/functions/format.html String functions
 - https://www.terraform.io/docs/configuration/functions/merge.html Collection functions
+- https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations
 
 ```
 terraform apply -input=false -auto-approve
