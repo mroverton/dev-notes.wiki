@@ -76,6 +76,12 @@ provider "aws" {
 ```
 module "some-mod" {
   source = "git::http://repo.server.com/terraform-mods/repo.git//my-mod?ref=branchname"
+
+  # pass a provider
+  providers = {
+    aws = aws.myalias
+  }
+}
 ```
 
 ## Convert k/v to key/value
