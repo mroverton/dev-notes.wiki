@@ -6,7 +6,7 @@
 - https://registry.terraform.io/
 - [String functions](https://www.terraform.io/docs/configuration/functions/format.html)
 - [Collection functions](https://www.terraform.io/docs/configuration/functions/merge.html)
-- [life-cycle](]https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations)
+- [life-cycle](https://www.terraform.io/docs/configuration/resources.html#lifecycle-lifecycle-customizations)
 - [AWS Instance](https://www.terraform.io/docs/providers/aws/r/instance.html)
 
 ```
