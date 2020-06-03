@@ -96,3 +96,10 @@ set -o xtrace
 /etc/eks/bootstrap.sh ${var.cluster_name}
 EOF
 ```
+## Random String
+```
+resource "random_string" "suffix" {
+  length  = 8
+  special = false
+}
+```
