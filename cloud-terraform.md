@@ -4,6 +4,7 @@
 # Terraform
 - https://www.terraform.io/docs/index.html
 - https://registry.terraform.io/
+- https://www.terraform.io/docs/configuration/functions/format.html String functions
 
 ```
 terraform apply -input=false -auto-approve
