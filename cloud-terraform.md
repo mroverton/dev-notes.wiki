@@ -57,6 +57,15 @@ data "terraform_remote_state" "shared" {
     region  = "us-east-1"
   }
 }
+
+provider "aws" {
+  version                 = "~> 2.52"
+  alias                   = "east"
+  region                  = "us-east-1"
+  shared_credentials_file = "~/.aws/account1"
+  profile                 = "profile1"
+}
+
 ```
 
 ## Module call with branch
