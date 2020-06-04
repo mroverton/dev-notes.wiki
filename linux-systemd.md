@@ -4,6 +4,7 @@
 # systemd
 ```
 sudo vim /etc/systemd/system/disable-transparent-huge-pages.service
+
 [Unit]
 Description=Disable Transparent Huge Pages
 
@@ -14,15 +15,19 @@ ExecStart=/bin/sh -c "/usr/bin/echo "never" | tee /sys/kernel/mm/transparent_hug
 
 [Install]
 WantedBy=multi-user.target
-
+```
+## Commands
+```
 systemctl enable disable-transparent-huge-pages
 systemctl start disable-transparent-huge-pages
 systemctl status disable-transparent-huge-pages
 systemctl daemon-reload # after editing a file
 
 systemctl daemon-reload
+```
 
-
+## Edit
+```
 sudo systemctl edit --full atlantis.service
 
 [Unit]
