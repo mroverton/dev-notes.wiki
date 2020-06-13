@@ -8,6 +8,12 @@
 `ansible-doc -l`
 ### Documentation
 `ansible-doc <module-name>`
+### Debugging
+```
+ansible-playbook -C -i ansible.inv ../ansible/host-setup.yml --list-tasks
+ansible-playbook -C -i ansible.inv ../ansible/host-setup.yml -t tagname
+ansible-playbook -C -i ansible.inv ../ansible/host-setup.yml -t tagname -vvv
+```
 
 
 ## Terraform Setup
