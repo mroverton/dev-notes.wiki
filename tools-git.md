@@ -23,6 +23,9 @@ git log --summary --diff-filter=D
 # protect against Windows line endings
 git config --global core.autocrlf true
 
+# What in the stage
+git diff --staged
+
 # What changed
 git-all.rb \
 -q log v1.3.0.17..v1.3.0.18 \
