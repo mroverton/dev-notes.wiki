@@ -64,6 +64,9 @@ docker inspect --format='{{json .State.Health}}' $(dc ps -q svcname) |jq .
 https://gist.github.com/BretFisher/5e1a0c7bcca4c735e716abf62afad389
 ```
 screen ~/Library/Containers/com.docker.docker/Data/com.docker.driver.amd64-linux/tty
+- [Elastic Doc](https://www.elastic.co/guide/en/elasticsearch/reference/7.8/docker.html) has
+  screen ~/Library/Containers/com.docker.docker/Data/vms/0/tty
+
 docker run --rm -it --privileged --pid=host walkerlee/nsenter -t 1 -m -u -i -n sh
 docker run -it --rm --privileged --pid=host justincormack/nsenter1
 ```
