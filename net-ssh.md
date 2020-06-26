@@ -95,6 +95,7 @@ sudo -i
 vi /etc/ssh/sshd_config
 # Allow reverse proxy to bind to 0.0.0.0
 GatewayPorts yes
+service sshd restart # does not affect current connections
 ```
 - If backgrounded, you can find the process with
 ```
