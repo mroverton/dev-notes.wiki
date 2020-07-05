@@ -110,3 +110,16 @@ cat pub_key |ssh <name|ip> 'cat - >> .ssh/authorized_keys'
 ```
 rsync -av --rsync-path="sudo rsync" dfe-root:/etc ./
 ```
+
+# VSCode with elevated privs
+```
+sed -i s/"-o RemoteCommand=none"/""/ ~/.vscode/extensions/ms-vscode-remote.remote-ssh-*/out/extension.js
+sed -i s/"bash"/""/ ~/.vscode/extensions/ms-vscode-remote.remote-ssh-*/out/extension.js
+
+# ~/.ssh/config sample
+Host pi-for-newuser
+  Hostname pi
+  User pi
+  RemoteCommand sudo -u newuser -i
+
+```
