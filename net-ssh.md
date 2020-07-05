@@ -112,6 +112,7 @@ rsync -av --rsync-path="sudo rsync" dfe-root:/etc ./
 ```
 
 # VSCode with elevated privs
+- https://github.com/microsoft/vscode/issues/48659
 ```
 sed -i s/"-o RemoteCommand=none"/""/ ~/.vscode/extensions/ms-vscode-remote.remote-ssh-*/out/extension.js
 sed -i s/"bash"/""/ ~/.vscode/extensions/ms-vscode-remote.remote-ssh-*/out/extension.js
