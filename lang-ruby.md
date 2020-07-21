@@ -165,3 +165,16 @@ Look here to find different implementations
 - Currently [[asdf|tools asdf]] is the best
 - https://github.com/rbenv/rbenv
 - https://rvm.io/
+
+# Bundler
+```
+gem install bundler
+bundle init # creates Gemfile for new project
+bundle # install contents of Gemfile
+
+# Add to top of scripts for auth bundle exec
+#!/usr/bin/env ruby
+require 'rubygems'
+require 'bundler/setup'
+
+```
