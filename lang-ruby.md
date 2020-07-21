@@ -162,6 +162,6 @@ SecureRandom.hex(32)
 
 # Version managers
 Look here to find different implementations 
-- Use [[asdf|tools asdf]] instead
+- Currently [[asdf|tools asdf]] is the best
 - https://github.com/rbenv/rbenv
 - https://rvm.io/
